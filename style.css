@@ -1,6 +1,5 @@
 
 *, *::before, *::after {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
@@ -223,12 +222,14 @@ p2 {
 /* Social Links List */
 
 .social-list {
-  color: #17171700 !important; 
   display: flex;
   flex-direction: row;
-  gap: 20px ;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
   font-family: FiraCode;
-  
+  list-style: none;
+  width: 100%;
 }
 
 #waveform {
@@ -371,4 +372,18 @@ main {
   height: auto;
 }
 
+@media (max-width: 600px) {
+  .social-list { flex-direction: column; align-items: center; }
+  .linkbox { width: 80vw; max-width: 300px; }
+  main { grid-template-columns: 1fr; }
+  .soundcloud-card { padding: 0.5rem; }
+  .bce iframe { width: 100% !important; }
+  h3 { font-size: 1rem; }
+}
 
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+  scrollbar-width: none; 
+}
+body::-webkit-scrollbar { display: none; } 

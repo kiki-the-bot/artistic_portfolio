@@ -66,34 +66,9 @@
 
     <h3>░▒▓█[ LATEST_RELEASE ]█▓▒░</h3>
     <section class="bce" >
-      <iframe style="border: 0; width: 400px; height: 462px;" src="https://bandcamp.com/EmbeddedPlayer/track=843557508/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/transparent=true/" seamless><a href="https://djguaracha.bandcamp.com/track/xx3ballezoterik0o0oxx">xX3ballEzoteRik0o0oXx by djguaracha</a></iframe>
+      <iframe style="border: 0; width: 350px; height: 442px;" src="https://bandcamp.com/EmbeddedPlayer/track=3570812155/size=large/bgcol=333333/linkcol=0f91ff/tracklist=false/transparent=true/" seamless><a href="https://djguaracha.bandcamp.com/track/nano-kontrol">nano_kontrol by djguaracha</a></iframe>
     </section>
-<p2>La verdad, agarré la inspiración para este release por mi gusto hacia lo esotérico y el redescubrimiento de aquella ola de música tribal que se dio en Monterrey en su momento. Tuve esta epifanía cuando andaba en la combi y el chofer traía unas rolas de guaracha bien pesadas, y pensé que tenía que recrear ese sonido con una calidad técnica perfecta, jajaja. Empezó como un experimento irónico en cierta parte, pero al final me di cuenta de que estaba muy bueno para dejarlo morir en la ironía.
-</p2>
-    <h3>░▒▓█[ FEATURED_BEATS ]█▓▒░</h3>
-  
-<main>
-      <section class="catalog">
-              <h1>[ 001 ]::::::::[ 0x0FF ]</h1>
-            <button id="playBtn" class="btn">
-              <span class="icon ">▶</span>             
-            </button>
-        <div class="track" id="waveform"></div>
-
-              <h1>[ 002 ]::::::::[ 0xFFF ]</h1> 
-            <button id="playBtn2" class="btn" >
-              <span class="icon ">▶</span>
-            </button>
-        <div class="track" id="waveform2"></div>
-
-              <h1>[ 003 ]::::::::[ 0xFF0 ]</h1> 
-            <button id="playBtn3" class="btn" >
-              <span class="icon">▶</span>
-            </button>
-        <div class="track" id="waveform3"></div>
-
-  </section>
-</main>
+<p2>This track was the culmination of 120 something hours of work. I really took myself to my mental limit trying to achieve perfection on this track. I lowkey feel like this was the peak of my technical skill for this year lol.</p2>
 
   <h3> ░▒▓█[ LISTEN_0N_SOUNDCLOU ]█▓▒░ </h3>
 <section class="soundcloud-card">
@@ -155,113 +130,6 @@
 <footer class="disclaimer">
   <a>Human made art for human consumption ©</a>
 </footer>
-
-<script type="module">
-
-const icon = document.getElementsByClassName("icon");
-const playbtn = document.getElementById("playBtn");
-const wavesurfer = WaveSurfer.create
-({
-  container: '#waveform',
-  waveColor: '#f9f9f9',
-  progressColor: '#34353a',
-  url: 'audio/dubstep_demo.mp3',
-  barWidth: '3',
-  cursorColor: '#ddd5e9',
-  cursorWidth: 5,
-  dragToSeek: true,
-
-})
-
-playbtn.onclick = function(){
-  wavesurfer.playPause()
-};
-
-wavesurfer.on('play', () => {
-  wavesurfer.setOptions({
-    waveColor: '#bbff01',
-  })
-});
-
-wavesurfer.on('pause', () => {
-  wavesurfer.setOptions({
-    waveColor: '#fffff',
-  })
-
-})
-
-
-</script>
-
-<script type="module">
-
-const playbtn2 = document.getElementById("playBtn2");
-const wavesurfer = WaveSurfer.create({
-  container: '#waveform2',
-  waveColor: '#f9f9f9',
-  progressColor: '#34353a',
-  url: 'audio/rottenbeat.mp3',
-  barWidth: '3',
-  cursorColor: '#ddd5e9',
-  cursorWidth: 5,
-  dragToSeek: true,
-
-})
-
-playbtn2.onclick = function(){
-  wavesurfer.playPause()
-};
-
-wavesurfer.on('play', () => {
-  wavesurfer.setOptions({
-    waveColor: '#bbff01',
-  })
-});
-
-wavesurfer.on('pause', () => {
-  wavesurfer.setOptions({
-    waveColor: '#fffff',
-  })
-
-})
-
-</script>
-
-<script type="module">
-
-
-const playbtn3 = document.getElementById("playBtn3");
-const wavesurfer = WaveSurfer.create({
-  container: '#waveform3',
-  waveColor: '#f9f9f9',
-  progressColor: '#34353a',
-  url: 'audio/beat1.mp3',
-  barWidth: '3',
-  cursorColor: '#ddd5e9',
-  cursorWidth: 5,
-  dragToSeek: true,
-
-})
-
-playbtn3.onclick = function(){
-  wavesurfer.playPause()
-};
-
-wavesurfer.on('play', () => {
-  wavesurfer.setOptions({
-    waveColor: '#bbff01',
-  })
-});
-
-wavesurfer.on('pause', () => {
-  wavesurfer.setOptions({
-    waveColor: '#fffff',
-  })
-
-})
-</script>
-
-
 
 <div class="meirllol">
 
